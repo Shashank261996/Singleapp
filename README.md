@@ -1,0 +1,2 @@
+# Singleapp
+info
